@@ -8,8 +8,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "RoomioSDK",
-            url: "https://cdn.roomio.io/sdk/ios/0.0.16/RoomioSDK.xcframework.zip",
-            checksum: "76756cc24d957215f81e9a1cf11e9cc7cbd0273376feecd4a14fdae68886eeed"
+            url: "https://cdn.roomio.io/sdk/ios/0.0.17/RoomioSDK.xcframework.zip",
+            checksum: "54de3ce594006c73d717db54d83acae433b58c540cdaee800cf8468dd3596b5a"
         ),
     ]
 )
